@@ -1,2 +1,3 @@
-# Python-Programming-Practice
-Python practice problems, OOP and projects
+# Python Programming Practice
+
+Topic-wise Python practice solutions organized into 15 folders.
